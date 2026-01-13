@@ -1,0 +1,21 @@
+{
+  "repository": "devPCalc",
+  "github_repo": "local",
+  "github_url": "local-repo",
+  "mcp_url": "N/A (not a GitHub repo)",
+  "is_github_repo": false,
+  "generated_at": "2026-01-13T01:29:13Z",
+  "branch": "main",
+  "commit": "HEAD
+none",
+  "mcp_endpoints": {
+    "readme": "N/A (not a GitHub repo)/readme",
+    "docs": "N/A (not a GitHub repo)/docs",
+    "structure": "N/A (not a GitHub repo)/structure"
+  },
+  "local_paths": {
+    "root": "/Users/admin/dev/activeProjects/devPCalc",
+    "git_dir": ".git",
+    "jj_dir": ".jj"
+  }
+}
